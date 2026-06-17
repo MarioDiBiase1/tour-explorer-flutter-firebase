@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "1030554764095",
+    "project_id": "es-project-b88fb",
+    "storage_bucket": "es-project-b88fb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030554764095:android:93c169cb0acad8431d098a",
+        "android_client_info": {
+          "package_name": "com.example.es_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkXFYyMdZX6uVfXXNw6wZ5U2G_wCLzj2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030554764095:android:df606287c5fdfd441d098a",
+        "android_client_info": {
+          "package_name": "com.example.esercizio_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkXFYyMdZX6uVfXXNw6wZ5U2G_wCLzj2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030554764095:android:938c43499a3fdabc1d098a",
+        "android_client_info": {
+          "package_name": "com.example.esercizio_tour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkXFYyMdZX6uVfXXNw6wZ5U2G_wCLzj2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030554764095:android:8ee0301fc2b573db1d098a",
+        "android_client_info": {
+          "package_name": "com.example.tour_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkXFYyMdZX6uVfXXNw6wZ5U2G_wCLzj2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
